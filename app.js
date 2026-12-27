@@ -1,3 +1,5 @@
+<script src="script.js">
+
 window.addEventListener("load", function () {
     alert("welcome to monde mwakoi website enjoy");
 });
@@ -10,3 +12,4 @@ shopButtons.forEach(function (button) {
         alert("thank you mushemi for buying");
     });
 });
+</script>
